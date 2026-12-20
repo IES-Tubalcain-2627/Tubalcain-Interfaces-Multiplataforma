@@ -6,6 +6,7 @@ import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.tooling.preview.Preview
+import net.tubalcain.interfacesmultiplataforma.clase09.hora1.EditorPerfil
 import net.tubalcain.interfacesmultiplataforma.planazoApp.screens.PlanazoApp
 
 class MainActivity : ComponentActivity() {
@@ -14,7 +15,7 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
 
         setContent {
-            PlanazoApp()
+            EditorPerfil()
         }
     }
 }
